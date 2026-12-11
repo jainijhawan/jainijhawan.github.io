@@ -1180,16 +1180,16 @@ if (typeof module !== 'undefined' && module.exports) {
                 intelligence_bounce_risk: intelligenceReport.engagementProfile?.bounceRisk || 'Unknown'
             };
             
-            console.log('📧 Sending intelligence-enhanced email with', Object.keys(templateParams).length, 'parameters...');
-            
-            // Send email using the same service and template as main system
-            emailjs.send('service_visitor_tracking', 'template_visitor_tracking', templateParams)
-                .then(function(response) {
-                    console.log('📧 Intelligence-enhanced email sent successfully:', response);
-                }, function(error) {
-                    console.error('❌ Error sending intelligence email:', error);
-                    console.error('❌ Error details:', error.text || error.message);
-                });
+            console.log('📧 [DISABLED] Would send intelligence-enhanced email with', Object.keys(templateParams).length, 'parameters...');
+
+            // Send email using the same service and template as main system — DISABLED (auto-emails spammed inbox)
+            // emailjs.send('service_visitor_tracking', 'template_visitor_tracking', templateParams)
+            //     .then(function(response) {
+            //         console.log('📧 Intelligence-enhanced email sent successfully:', response);
+            //     }, function(error) {
+            //         console.error('❌ Error sending intelligence email:', error);
+            //         console.error('❌ Error details:', error.text || error.message);
+            //     });
                 
         } catch (error) {
             console.error('❌ Error preparing intelligence email:', error);
