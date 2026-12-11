@@ -684,27 +684,27 @@ document.head.appendChild(o)}initApollo();</script>
 								<div class="fh5co-heading fh5co-heading-sm">
 									<h2>Who I Am 👨🏻‍💻 &amp; What I Do 🛠️</h2>
 								</div>
-								<pre style="background: #1F1F24; padding: 22px; border-radius: 8px; font-family: 'Source Code Pro', monospace; font-size: 16px; line-height: 1.6; overflow-x: auto; border-left: 4px solid #A564C8; color: #FFFFFF; font-weight: 700;"><span style="color: #FC5FA3;">const</span> <span style="color: #D0A8FF;">aboutMe</span> <span style="color: #FFFFFF">=</span> <span style="color: #FFFFFF">{</span>
-	<span style="color: #D0A8FF;">name</span><span style="color: #FFFFFF">:</span> <span style="color: #FC6A5D;">"Jai Nijhawan"</span><span style="color: #FFFFFF">,</span>
-	<span style="color: #D0A8FF;">role</span><span style="color: #FFFFFF">:</span> <span style="color: #FC6A5D;">"Senior iOS Engineer"</span><span style="color: #FFFFFF">,</span>
-	<span style="color: #D0A8FF;">experience</span><span style="color: #FFFFFF">:</span> <span style="color: #FFD700;">7</span><span style="color: #FFFFFF">+</span> <span style="color: #FC6A5D;">"years"</span><span style="color: #FFFFFF">,</span>
-	<span style="color: #D0A8FF;">specialization</span><span style="color: #FFFFFF">:</span> <span style="color: #FC6A5D;">"Apps used by millions"</span><span style="color: #FFFFFF">,</span>
-	<span style="color: #D0A8FF;">primaryLanguage</span><span style="color: #FFFFFF">:</span> <span style="color: #FC6A5D;">"Swift"</span><span style="color: #FFFFFF">,</span>
-	<span style="color: #D0A8FF;">expertise</span><span style="color: #FFFFFF">:</span> [
-		<span style="color: #FC6A5D;">"SwiftUI & UIKit"</span><span style="color: #FFFFFF">,</span>
-		<span style="color: #FC6A5D;">"Swift Concurrency"</span><span style="color: #FFFFFF">,</span>
-		<span style="color: #FC6A5D;">"Modular SDKs (SPM, Kotlin Multiplatform)"</span><span style="color: #FFFFFF">,</span>
-		<span style="color: #FC6A5D;">"Performance, Payments & Real-time Calling"</span><span style="color: #FFFFFF">,</span>
-		<span style="color: #FC6A5D;">"A/B Testing & CI/CD"</span>
-	],
-	<span style="color: #D0A8FF;">values</span><span style="color: #FFFFFF">:</span> {
-		<span style="color: #D0A8FF;">quality</span><span style="color: #FFFFFF">:</span> <span style="color: #FC6A5D;">"Never compromise on details"</span><span style="color: #FFFFFF">,</span>
-		<span style="color: #D0A8FF;">approach</span><span style="color: #FFFFFF">:</span> <span style="color: #FC6A5D;">"Fun & Functional"</span><span style="color: #FFFFFF">,</span>
-		<span style="color: #D0A8FF;">commitment</span><span style="color: #FFFFFF">:</span> <span style="color: #FC6A5D;">"On-time delivery"</span><span style="color: #FFFFFF">,</span>
-		<span style="color: #D0A8FF;">philosophy</span><span style="color: #FFFFFF">:</span> <span style="color: #FC6A5D;">"User-centric design"</span>
-	},
-	<span style="color: #D0A8FF;">promise</span><span style="color: #FFFFFF">:</span> <span style="color: #FC6A5D;">"Turn your app dreams into reality! 🚀"</span>
-<span style="color: #FFFFFF">}</span><span style="color: #FFFFFF">;</span></pre>
+								<pre style="background: #1F1F24; padding: 22px; border-radius: 8px; font-family: 'Source Code Pro', monospace; font-size: 16px; line-height: 1.6; overflow-x: auto; border-left: 4px solid #A564C8; color: #FFFFFF; font-weight: 700;"><span style="color: #FC5FA3;">struct</span> <span style="color: #5DD8FF;">AboutMe</span> {
+    <span style="color: #FC5FA3;">let</span> <span style="color: #67B7A4;">name</span> = <span style="color: #FC6A5D;">"Jai Nijhawan"</span>
+    <span style="color: #FC5FA3;">let</span> <span style="color: #67B7A4;">role</span> = <span style="color: #FC6A5D;">"Senior iOS Engineer"</span>
+    <span style="color: #FC5FA3;">let</span> <span style="color: #67B7A4;">experience</span> = <span style="color: #FC6A5D;">"7+ years"</span>
+    <span style="color: #FC5FA3;">let</span> <span style="color: #67B7A4;">specialization</span> = <span style="color: #FC6A5D;">"Apps used by millions"</span>
+    <span style="color: #FC5FA3;">let</span> <span style="color: #67B7A4;">primaryLanguage</span> = <span style="color: #FC6A5D;">"Swift"</span>
+    <span style="color: #FC5FA3;">let</span> <span style="color: #67B7A4;">expertise</span>: [<span style="color: #D0A8FF;">String</span>] = [
+        <span style="color: #FC6A5D;">"SwiftUI &amp; UIKit"</span>,
+        <span style="color: #FC6A5D;">"Swift Concurrency"</span>,
+        <span style="color: #FC6A5D;">"Modular SDKs (SPM, Kotlin Multiplatform)"</span>,
+        <span style="color: #FC6A5D;">"Performance, Payments &amp; Real-time Calling"</span>,
+        <span style="color: #FC6A5D;">"A/B Testing &amp; CI/CD"</span>
+    ]
+    <span style="color: #FC5FA3;">let</span> <span style="color: #67B7A4;">values</span>: [<span style="color: #D0A8FF;">String</span>: <span style="color: #D0A8FF;">String</span>] = [
+        <span style="color: #FC6A5D;">"quality"</span>: <span style="color: #FC6A5D;">"Never compromise on details"</span>,
+        <span style="color: #FC6A5D;">"approach"</span>: <span style="color: #FC6A5D;">"Fun &amp; Functional"</span>,
+        <span style="color: #FC6A5D;">"commitment"</span>: <span style="color: #FC6A5D;">"On-time delivery"</span>,
+        <span style="color: #FC6A5D;">"philosophy"</span>: <span style="color: #FC6A5D;">"User-centric design"</span>
+    ]
+    <span style="color: #FC5FA3;">let</span> <span style="color: #67B7A4;">promise</span> = <span style="color: #FC6A5D;">"Turn your app dreams into reality! 🚀"</span>
+}</pre>
 
 
 							</div>
